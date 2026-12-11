@@ -1,6 +1,10 @@
 # Indecomposable polytopes whose decomposable faces are exactly the three-faces
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25088366.svg)](https://doi.org/10.5281/zenodo.25088366)
+
 Author: Yitzchak Shmalo, The Hebrew University of Jerusalem.
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25088366
 
 For a d-polytope P, let D_d(P) be the set of k in {2, ..., d-1} such that every k-face of P is Minkowski
 decomposable. Pineda-Villavicencio (arXiv:2612.14887) asked which sets occur as D_d(P) for an indecomposable

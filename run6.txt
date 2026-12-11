@@ -1,0 +1,13 @@
+d = 6; base R_5: f-vector (116, 330, 330, 135, 21)
+zeros of h on the base: [(Fraction(1, 1), Fraction(1, 1), Fraction(1, 1), Fraction(0, 1), Fraction(0, 1))]
+P_6: f-vector (231, 775, 990, 600, 177, 23)
+base R_5: type cone dimension 1 (indecomposable iff 1); every 2-face has 4 vertices: True; 3-faces type cone dimensions [(3, 135)]
+P_6, 2-faces: type cone dimension modulo translations -> count [(1, 9), (2, 981)]
+P_6, 3-faces: type cone dimension modulo translations -> count [(2, 18), (3, 582)]
+P_6, 4-faces: type cone dimension modulo translations -> count [(1, 12), (3, 15), (4, 150)]
+P_6, 5-faces: type cone dimension modulo translations -> count [(1, 5), (2, 3), (4, 3), (5, 12)]
+P_6, 6-faces: type cone dimension modulo translations -> count [(1, 1)]
+P_6 indecomposable: True;  D_6(P_6) = [3]
+control, height h + 1: type cone dimension 2 (decomposable expected, value > 1)
+RESULT PASS
+rc=0

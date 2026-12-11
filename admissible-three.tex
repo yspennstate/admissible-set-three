@@ -1,0 +1,355 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+
+\title{Indecomposable polytopes whose decomposable faces are exactly the three-faces}
+\author{Yitzchak Shmalo\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer
+Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Research done in partnership with Axia
+(BRAG Research Partnership).}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}\sloppy
+For every $d\ge5$ we construct a Minkowski indecomposable $d$-polytope whose three-dimensional faces are all
+decomposable, while it has an indecomposable face of every other dimension between $2$ and $d-1$. In the language of
+Pineda-Villavicencio, the set $\{3\}$ is admissible in every dimension $d\ge4$. In dimension five this was the only
+case he left open, so there the admissible sets are exactly $\emptyset$, $\{3\}$, $\{4\}$, $\{2,3\}$,
+$\{3,4\}$ and $\{2,3,4\}$. The polytope is a lift of his polytope $R_{d-1}$ over one of its vertices. For any such
+lift of an indecomposable polytope we determine the dimensions in which all faces are decomposable; applied to his
+polytopes $M_{d-1}$ and $A_{d-1}$ it shows that $\{3,\dots,d-2\}$ is admissible for $d\ge5$ and $\{4,\dots,d-2\}$ for
+$d\ge6$.
+\end{abstract}
+
+\section{Introduction}
+
+The question is which patterns of decomposable faces an indecomposable polytope can have; we settle the last open
+case in dimension five and the same pattern in every higher dimension.
+
+The Minkowski sum of polytopes $X$ and $Y$ is $X+Y=\{x+y: x\in X,\ y\in Y\}$. A polytope $P$ is
+\emph{indecomposable} if whenever $P=X+Y$, both $X$ and $Y$ are homothetic to $P$, that is, of the form $t+\rho P$
+with $\rho\ge0$; otherwise $P$ is \emph{decomposable}. Every edge and every triangle is indecomposable, and a polygon is
+indecomposable exactly when it is a triangle \cite[Proposition~2.4]{PV}. Smilansky \cite{S86} constructed an
+indecomposable $4$-polytope all of whose facets are decomposable, extended the construction to every dimension $d\ge4$,
+and asked how far this phenomenon extends to faces of lower dimension \cite[Section~3]{S86}. Pineda-Villavicencio
+\cite[Corollary~1.4]{PV} proved that for every $d\ge4$ the largest $k$ such that every indecomposable $d$-polytope has an
+indecomposable $k$-face is $k=1$, and introduced the following invariant.
+
+\begin{definition}[{\cite[Definition~1.6]{PV}}]
+For a $d$-polytope $P$ let
+\[
+  D_d(P)=\{k\in\{2,\dots,d-1\}:\ \text{every $k$-face of $P$ is decomposable}\}.
+\]
+A set $S\subseteq\{2,\dots,d-1\}$ is \emph{admissible in dimension $d$} if $D_d(P)=S$ for some indecomposable
+$d$-polytope $P$.
+\end{definition}
+
+If every $2$-face of $P$ is decomposable then so is every $3$-face, since a $3$-polytope whose facets are all
+decomposable is decomposable \cite[Corollary~6.9]{S87} (see \cite[(1.2)]{PV}); this rules out every set that contains
+$2$ but not $3$. Pineda-Villavicencio showed that the admissible sets in dimension four are exactly
+$\emptyset$, $\{3\}$ and $\{2,3\}$, and that in dimension five the sets $\emptyset$, $\{4\}$, $\{2,3\}$, $\{3,4\}$ and
+$\{2,3,4\}$ are admissible while $\{2\}$ and $\{2,4\}$ are not; the admissibility of $\{3\}$ in dimension five is left
+open \cite[Corollary~1.9]{PV}. In every dimension $d\ge4$ the simplex realises $\emptyset$, Smilansky's polytopes
+realise $\{d-1\}$, and the polytopes $R_d$ and $M_d$ of Pineda-Villavicencio realise $\{2,3\}$ and $\{2,\dots,d-1\}$;
+his polytope $A_d$ realises $\{3,\dots,d-1\}$ for $d\ge5$ \cite[Corollary~1.8]{PV}. Which sets are admissible in each
+dimension is his admissible-set problem \cite[Problem~1.7]{PV}.
+
+\begin{theorem}\label{thm:main}
+For $d\ge5$ let
+\[
+  P_d=\Bigl\{(x,t)\in\R^{d}\times\R:\ x_i\ge0,\ \ \sum_{i=1}^{d}x_i=3,\ \ x_i+x_j\le2\ (i<j),\ \
+  0\le t\le x_4+x_5+\dots+x_d\Bigr\}.
+\]
+Then $P_d$ is an indecomposable $d$-polytope and $D_d(P_d)=\{3\}$.
+\end{theorem}
+
+In words: every $3$-face of $P_d$ splits as a Minkowski sum in a non-trivial way, yet $P_d$ itself does not, and for
+every other dimension $k\in\{2,4,5,\dots,d-1\}$ some $k$-face of $P_d$ does not split either.
+
+\begin{corollary}\label{cor:five}
+The set $\{3\}$ is admissible in every dimension $d\ge4$. The admissible sets in dimension five are exactly
+\[
+  \emptyset,\quad\{3\},\quad\{4\},\quad\{2,3\},\quad\{3,4\},\quad\{2,3,4\}.
+\]
+\end{corollary}
+
+\begin{proof}
+For $d=4$ this is part of \cite[Corollary~1.9]{PV}, and for $d\ge5$ it is Theorem~\ref{thm:main}. Of the eight subsets
+of $\{2,3,4\}$, \cite[Corollary~1.9]{PV} shows that five of the remaining seven are admissible in dimension five and
+that $\{2\}$ and $\{2,4\}$ are not.
+\end{proof}
+
+The base of $P_d$, that is, its image under $(x,t)\mapsto x$, is the polytope $R_{d-1}$ of Pineda-Villavicencio,
+written in the coordinates of \cite[proof of Claim~3.2.3]{PV}: it is indecomposable, every $2$-face is a quadrilateral,
+and $D_{d-1}(R_{d-1})=\{2,3\}$ \cite[Theorem~3.2 and Corollary~1.8]{PV}. The height $x_4+\dots+x_d$ vanishes at a
+single vertex of the base. Section~\ref{sec:lift} studies such lifts in general (Proposition~\ref{prop:faces}): a lift
+over a vertex never has $2$ or $d-1$ in its set $D_d$, and keeps a dimension $k\ge3$ of $D_{d-1}$ of the base exactly
+when the $(k-1)$-faces of the base through that vertex are decomposable. Theorem~\ref{thm:main} follows at once
+(Section~\ref{sec:proof}), and so does the following.
+
+\begin{corollary}\label{cor:more}
+For $d\ge5$ the set $\{3,\dots,d-2\}$ is admissible in dimension $d$, and for $d\ge6$ so is $\{4,\dots,d-2\}$. In
+particular $\{3,4\}$ and $\{4\}$ are admissible in dimension six.
+\end{corollary}
+
+For $d\ge7$ the proof of Theorem~\ref{thm:main} uses the facts about $R_{d-1}$ proved in \cite{PV}; for $d=5$ and $d=6$
+these facts, and the conclusion of Theorem~\ref{thm:main}, are also checked by exact computation
+(Section~\ref{sec:check}).
+
+\section{Lifts over a vertex}\label{sec:lift}
+
+Let $Q\subseteq\R^m$ be a polytope and $h$ an affine function that is nonnegative on $Q$. Write
+\[
+  W_h(Q)=\{(x,t)\in\R^m\times\R:\ x\in Q,\ 0\le t\le h(x)\},
+\]
+and $\pi(x,t)=x$.
+
+\begin{lemma}\label{lem:lift}
+Let $Q$ be a polytope and $h$ an affine function, nonnegative on $Q$.
+\begin{enumerate}
+\item[\textup{(a)}] If $Q$ is decomposable, then $W_h(Q)$ is decomposable.
+\item[\textup{(b)}] If $\dim Q\ge1$ and $\delta=\min_Qh>0$, then $W_h(Q)$ is decomposable.
+\item[\textup{(c)}] If $\dim Q\ge1$, $Q$ is indecomposable and $h$ vanishes at exactly one point of $Q$, then $W_h(Q)$
+is indecomposable.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Write $h(x)=\ell(x)+c$ with $\ell$ linear and let $Q=U+V$ with $U$ not homothetic to $Q$. Put
+$m_U=\min_U\ell$, $m_V=\min_V\ell$ and $\delta=\min_Qh=c+m_U+m_V\ge0$. The affine functions
+$h_U(u)=\ell(u)-m_U+\delta$ and $h_V(w)=\ell(w)-m_V$ are nonnegative on $U$ and $V$ and satisfy
+$h_U(u)+h_V(w)=h(u+w)$. Since $[0,a]+[0,b]=[0,a+b]$ for $a,b\ge0$, we get $W_h(Q)=W_{h_U}(U)+W_{h_V}(V)$. The summand
+$W_{h_U}(U)$ projects to $U$, which is not homothetic to $Q=\pi(W_h(Q))$, so it is not homothetic to $W_h(Q)$.
+
+(b) Here $W_h(Q)=W_{h-\delta}(Q)+\bigl(\{0\}\times[0,\delta]\bigr)$, and a segment is not homothetic to the polytope
+$W_h(Q)$, whose dimension is at least $2$.
+
+(c) Translate so that the zero of $h$ is the origin; then $h$ is linear. Let $W_h(Q)=A+B$. Since the origin lies in
+$A+B$, after translating $A$ and $B$ by opposite vectors we may assume that both contain the origin, and then
+$A,B\subseteq A+B=W_h(Q)$. Projecting, $Q=\pi(A)+\pi(B)$, so $\pi(A)=a+\alpha Q$ and $\pi(B)=b+\beta Q$ with
+$\alpha,\beta\ge0$. The set $\pi(A)$ contains $0$ and lies in $Q$, where $h\ge0$; hence $0$ minimises $h$ on $\pi(A)$.
+If $\alpha>0$ the unique minimiser of $h$ on $a+\alpha Q$ is $a$, so $a=0$; if $\alpha=0$ then $\pi(A)=\{a\}$ contains
+$0$, so again $a=0$. Likewise $b=0$, and $\alpha Q+\beta Q=Q$ gives $\alpha+\beta=1$. Since $A\subseteq W_h(Q)$ and
+$\pi(A)=\alpha Q$, every $(x,t)\in A$ satisfies $x\in\alpha Q$ and $0\le t\le h(x)$, so by linearity of $h$
+\[
+  A\subseteq W_h(\alpha Q)=\alpha W_h(Q),\qquad\text{and likewise}\qquad B\subseteq\beta W_h(Q).
+\]
+The support functions of $A$ and $B$ are therefore at most those of $\alpha W_h(Q)$ and $\beta W_h(Q)$, and the two
+sums agree, both being the support function of $W_h(Q)$. Hence $A=\alpha W_h(Q)$ and $B=\beta W_h(Q)$.
+\end{proof}
+
+\begin{remark}\label{rem:mcmullen}
+When $h$ vanishes at a vertex $v$ of $Q$ and $\dim Q\ge2$, part (c) also follows from McMullen's criterion
+\cite[Theorem~2]{McM}, in the form stated in \cite[Theorem~3.2]{HM}: a polytope with a strongly connected family of
+indecomposable faces (any two joined by a sequence of members in which consecutive members meet in at least an edge)
+touching every facet is indecomposable. Indeed, the bottom copy $Q\times\{0\}$, the triangle over an edge $[v,w]$ of $Q$,
+and the top copy $\{(x,h(x)):x\in Q\}$ are indecomposable faces; the triangle shares an edge with each copy, and the two
+copies contain every vertex of $W_h(Q)$.
+\end{remark}
+
+\begin{proposition}\label{prop:faces}
+Let $Q$ be an indecomposable $(d-1)$-polytope with $d\ge3$, let $v$ be a vertex of $Q$, and let $h$ be an affine
+function with $h\ge0$ on $Q$ that vanishes on $Q$ only at $v$. Then $W=W_h(Q)$ is an indecomposable $d$-polytope, and
+\[
+  D_d(W)=\bigl\{k\in D_{d-1}(Q):\ k\ge3,\ \text{every $(k-1)$-face of $Q$ containing $v$ is decomposable}\bigr\}.
+\]
+\end{proposition}
+
+\begin{proof}
+The polytope $W$ contains $Q\times\{0\}$ and a point with $t>0$, so it is $d$-dimensional, and it is indecomposable by
+Lemma~\ref{lem:lift}(c).
+
+We list the faces of $W$. Write $h=\ell+c$ with $\ell$ linear. Let $u\in\R^{d-1}$ and $b\in\R$, and let $G$ be the face
+of $W$ on which $(x,t)\mapsto u\cdot x+bt$ is maximal. If $b<0$, then $G=F\times\{0\}$, where $F$ is the face of $Q$
+maximising $u\cdot x$. If $b>0$, then $t=h(x)$ on $G$, and $G$ is the graph of $h$ over the face of $Q$ maximising
+$u\cdot x+bh(x)$. If $b=0$, then $G=W_h(F)$ where $F$ is the face of $Q$ maximising $u\cdot x$. Conversely every face $F$
+of $Q$ occurs in each of the three ways: if $F$ is exposed by $g$, take $(u,b)=(g,-1)$, $(g-\ell,1)$ and $(g,0)$. The
+bottom and top copies of a face $F$ are affinely isomorphic to $F$. The face $W_h(F)$ has dimension $\dim F+1$ unless
+$F=\{v\}$, in which case it is the vertex $(v,0)$.
+
+So for $2\le k\le d-1$ the $k$-faces of $W$ are the bottom and top copies of the $k$-faces of $Q$ and the faces $W_h(F)$
+for the $(k-1)$-faces $F$ of $Q$. By Lemma~\ref{lem:lift}, applied to $F$ and the restriction of $h$ to $F$, the face
+$W_h(F)$ is decomposable when $v\notin F$ (part (b), as $\dim F\ge1$), and when $v\in F$ it is decomposable exactly when
+$F$ is (parts (a) and (c); the restriction of $h$ vanishes on $F$ only at $v$). Hence every $k$-face of $W$ is
+decomposable exactly when every $k$-face of $Q$ is decomposable and every $(k-1)$-face of $Q$ containing $v$ is
+decomposable.
+
+For $k=d-1$ the first condition fails, since the only $(d-1)$-face of $Q$ is $Q$ itself. For $k=2$ the second condition
+fails, since the $1$-faces of $Q$ through $v$ are edges, and $v$ lies on at least one edge because $\dim Q\ge2$. For
+$3\le k\le d-2$ the first condition says $k\in D_{d-1}(Q)$.
+\end{proof}
+
+In particular $D_d(W)\subseteq D_{d-1}(Q)\setminus\{2\}$: a lift over a vertex can only remove dimensions. Every
+lifted triangle $W_h([v,w])$ is an indecomposable $2$-face, and the bottom copy of $Q$ is an indecomposable facet.
+
+\section{Proof of Theorem~\ref{thm:main}}\label{sec:proof}
+
+Let $d\ge5$ and let $Q=R_{d-1}\subseteq\R^d$, in the coordinates
+\[
+  R_{d-1}=\Bigl\{x\in\R^d:\ x_i\ge0,\ \sum_ix_i=3,\ x_i+x_j\le2\ (i<j)\Bigr\}
+\]
+used in \cite[proof of Claim~3.2.3]{PV} (there $x_i=1-y_i$ for the coordinates $y$ of \cite[(3.1)]{PV}). By
+\cite[Theorem~3.2]{PV}, $R_{d-1}$ is an indecomposable $(d-1)$-polytope, every $2$-face of $R_{d-1}$ is a quadrilateral,
+and every $2$-face and every $3$-face is decomposable; for each $4\le k\le d-2$ it has a face affinely isomorphic to
+$R_k$, which is indecomposable. Hence $D_{d-1}(R_{d-1})=\{2,3\}$, as recorded in \cite[Corollary~1.8]{PV}.
+
+Let $h(x)=x_4+\dots+x_d$, which is nonnegative on $Q$. If $h(x)=0$ for some $x\in Q$, then $x_4=\dots=x_d=0$ and
+$x_1+x_2+x_3=3$; since $x_2+x_3\le2$ we get $x_1\ge1$, and likewise $x_2,x_3\ge1$, so $x=v:=(1,1,1,0,\dots,0)$. This point
+lies in $Q$ and is the unique minimiser of the linear function $h$ there, hence a vertex. Thus $P_d=W_h(R_{d-1})$
+satisfies the hypotheses of Proposition~\ref{prop:faces}, and $P_d$ is an indecomposable $d$-polytope with
+\[
+  D_d(P_d)=\{k\in\{2,3\}:\ k\ge3,\ \text{every $(k-1)$-face of $R_{d-1}$ containing $v$ is decomposable}\}=\{3\},
+\]
+because the $2$-faces of $R_{d-1}$ are quadrilaterals and so are decomposable \cite[Proposition~2.4]{PV}.\qed
+
+\medskip
+Explicitly, for $d=5$ the polytope $P_5$ has the face vector $(69,194,200,90,17)$. The edge of $R_4$ from
+$v=(1,1,1,0,0)$ to $w=(\tfrac32,\tfrac12,\tfrac12,\tfrac12,0)$ lifts to the triangle with vertices $(v,0)$, $(w,0)$ and
+$(w,\tfrac12)$, an indecomposable $2$-face; the bottom copy of $R_4$ is an indecomposable facet; and each of the ninety
+$3$-faces is decomposable.
+
+\begin{proof}[Proof of Corollary~\ref{cor:more}]
+For every vertex $v$ of a polytope $Q$ there is an affine function $h$ that is nonnegative on $Q$ and vanishes on $Q$
+only at $v$: take $h=g-g(v)$ for a linear function $g$ whose minimum on $Q$ is attained only at $v$.
+
+Let $d\ge5$ and $Q=M_{d-1}$. By \cite[Theorem~4.7]{PV}, $M_{d-1}$ is an indecomposable $(d-1)$-polytope all of whose
+proper faces of dimension at least two are decomposable, so $D_{d-1}(M_{d-1})=\{2,\dots,d-2\}$. For any vertex $v$ and
+any $3\le k\le d-2$, every $(k-1)$-face of $M_{d-1}$ is a proper face of dimension at least two and so is decomposable.
+Proposition~\ref{prop:faces} gives $D_d(W_h(M_{d-1}))=\{3,\dots,d-2\}$.
+
+Let $d\ge6$ and $Q=A_{d-1}$. By \cite[Theorem~5.4]{PV}, $A_{d-1}$ is an indecomposable $(d-1)$-polytope all of whose
+proper faces of dimension at least three are decomposable, and some of its $2$-faces are triangles. Let $v$ be a vertex
+of a triangular $2$-face $T$. Then $D_{d-1}(A_{d-1})\supseteq\{3,\dots,d-2\}$. For $k=3$ the $2$-face $T$ contains $v$
+and is indecomposable, so $3\notin D_d(W_h(A_{d-1}))$. For $4\le k\le d-2$ every $(k-1)$-face of $A_{d-1}$ is a proper
+face of dimension at least three and so is decomposable. Proposition~\ref{prop:faces} gives
+$D_d(W_h(A_{d-1}))=\{4,\dots,d-2\}$.
+\end{proof}
+
+\section{Exact computation}\label{sec:check}
+
+The script \texttt{verify\_lift.py}, distributed with the source files, takes $d$ as input. In exact rational
+arithmetic it finds the vertices of $R_{d-1}$ and of $P_d$ by solving every square subsystem of the defining
+inequalities, forms all faces as intersections of the vertex sets of the facet inequalities, and for each face $F$ of
+dimension $k\ge2$ computes the dimension of the space of facet support numbers that are compatible at every vertex of
+$F$, minus $k$ for translations. This is the dimension of the type cone of $F$ modulo translations, and it equals $1$
+exactly when $F$ is indecomposable (compare \cite[Section~2]{PV}). For $d=5$ and $d=6$ the script confirms that the
+height vanishes on $R_{d-1}$ only at $v$, that $R_{d-1}$ is indecomposable with only quadrilateral $2$-faces and only
+decomposable $3$-faces, that $P_d$ is indecomposable, and that $D_d(P_d)=\{3\}$; the face vector of $P_6$ is
+$(231,775,990,600,177,23)$. As a control it checks that the lift by the strictly positive height $h+1$ is decomposable.
+
+\section*{Open problems}
+
+\begin{enumerate}
+\item Are $\{3,5\}$, $\{4,5\}$, $\{2,3,4\}$ and $\{2,3,5\}$ admissible in dimension six? Of the sixteen subsets of
+$\{2,3,4,5\}$, eight are now known to be admissible ($\emptyset$, $\{3\}$, $\{4\}$, $\{5\}$, $\{2,3\}$, $\{3,4\}$,
+$\{3,4,5\}$, $\{2,3,4,5\}$) and four contain $2$ but not $3$, which (1.2) of \cite{PV} excludes. The remaining four
+contain $5$ or $2$. A lift over a vertex cannot give them: by Proposition~\ref{prop:faces} its set never contains $2$,
+and never contains $d-1$, because the base is an indecomposable facet of the lift.
+
+\item Is $\{4\}$ admissible in every dimension $d\ge7$? Lifting the $6$-polytope $W$ of Corollary~\ref{cor:more} with
+$D_6(W)=\{4\}$ over a vertex $v'$ gives, by Proposition~\ref{prop:faces}, a $7$-polytope with set $\{4\}$ exactly when
+every $3$-face of $W$ through $v'$ is decomposable. The $3$-faces of $W$ over triangles of $A_5$ through the first vertex
+$v$ are indecomposable, by Lemma~\ref{lem:lift}(c), so $v'$ must avoid all of them. Such a vertex exists if $A_5$ has a vertex
+$u$ on no triangle through $v$ (take $v'=(u,0)$), which depends on the vertex figures of $A_5$; the same question recurs at
+each further lift, now for the triangles of the lifted polytope.
+
+\item What is the smallest number of vertices of an indecomposable $d$-polytope $P$ with $D_d(P)=\{3\}$
+\cite[Problem~1.10]{PV}? The lift over a vertex doubles the vertex count less one, so
+$n_5(\{3\})\le 2\cdot35-1=69$ and in general $n_d(\{3\})\le 2f_0(R_{d-1})-1$; the argument gives no lower bound, and the
+smallest example need not be a lift.
+
+\item Is every set admissible in dimension $d$ also admissible in dimension $d+1$? This holds for the sets realised in
+all dimensions in \cite[Corollary~1.8]{PV} and for $\{3\}$. Lifting over a vertex does not transport a set unchanged: by
+Proposition~\ref{prop:faces} it always removes $2$, and it drops every $k$ for which some $(k-1)$-face through the vertex
+is indecomposable. Other ways of raising the dimension, such as a pyramid or a product with a segment, change the faces
+in ways that would have to be controlled separately.
+
+\item What happens for a lift over a face of positive dimension, that is, when $h$ vanishes on a face $G$ of $Q$ with
+$\dim G\ge1$? The proof of Lemma~\ref{lem:lift}(c) uses that $h$ has a single zero: it places both summands at that zero.
+When the zero set is $G$, the projected summand $a+\alpha Q$ only has $0\in a+\alpha G$, so the summands are not pinned
+down, and both the lift and its faces through $G$ need a separate analysis.
+\end{enumerate}
+
+\section*{Code and data availability}
+The script \texttt{verify\_lift.py} (Python, standard library only) and its outputs for $d=5$ and $d=6$ are distributed
+with the source files at \url{https://github.com/yspennstate/admissible-set-three}. The work used Math
+Brain~\cite{MathBrainRepo}.
+
+\section*{Acknowledgments}
+This work was done by multiple AI agents, Claude (Anthropic) and Codex (OpenAI), connected to Math
+Brain~\cite{MathBrainRepo} and working inside the Brain framework~\cite{BrainFramework}; see also the Math Brain
+paper~\cite{MathBrainPaper}.
+
+\section*{Funding}
+The research presented in this paper was supported by the European Research Council (ERC) under the European Union's
+Horizon Europe research and innovation programme (grant agreement No.~101041711). It was also supported by the Simons
+Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Heights Labs,
+by Convex Nexus Capital, by the Israel Science Foundation (grant number 2258/19 and ISF Grant 4101/25), and by Axia
+through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its
+education credits programme (credit 530550103).
+
+\begin{thebibliography}{99}
+
+\bibitem{HM}
+A.~Higashitani and A.~Mori, Minkowski decomposability of symmetric edge polytopes, arXiv:2608.02445 (2026).
+
+\bibitem{McM}
+P.~McMullen, Indecomposable convex polytopes, Israel J. Math. 58 (1987), no.~3, 321--323.
+
+\bibitem{PV}
+G.~Pineda-Villavicencio, Indecomposable polytopes with decomposable faces, arXiv:2612.14887v1 (2026).
+
+\bibitem{S86}
+Z.~Smilansky, An indecomposable polytope all of whose facets are decomposable, Mathematika 33 (1986), no.~2,
+192--196.
+
+\bibitem{S87}
+Z.~Smilansky, Decomposability of polytopes and polyhedra, Geom. Dedicata 24 (1987), no.~1, 29--49.
+
+\bibitem{MathBrainRepo}
+Y.~Shmalo, \emph{Math Brain: public snapshot, code and tests}, 2026.
+\url{https://github.com/yspennstate/math-brain-public}
+
+\bibitem{MathBrainPaper}
+Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research}, October 2026.
+\url{https://github.com/yspennstate/math-brain-public/tree/main/papers/math-brain-2026-10-24}
+
+\bibitem{BrainFramework}
+Y.~Shmalo, \emph{Brain Framework}, public software repository, 2026.
+\url{https://github.com/yspennstate/brain-framework-public}
+
+\end{thebibliography}
+
+\section*{Declaration of competing interest}
+The author holds equity in Heights Labs and in Convex Nexus Capital and has a management role at Convex Nexus Capital.
+These entities are included in the funding declaration above.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+This paper is part of a broader research project on AI systems working on open problems in mathematics; the problem,
+the admissibility of $\{3\}$ in dimension five from \cite[Corollary~1.9]{PV}, was taken from the project's list of open
+problems. The polytope $P_5$, Lemma~\ref{lem:lift}(a) and (c) with their proofs, the classification of the faces of the lift by
+the sign of $b$ used in Proposition~\ref{prop:faces}, and an exact-arithmetic face and type-cone checker were produced by
+an OpenAI Codex session (model gpt-6.2-sol). A second Codex session that had not seen the
+first one's reasoning audited that proof and its computations. Claude Opus 5.5 (Anthropic) checked the proof and the
+cited statements of \cite{PV} against the source, wrote Lemma~\ref{lem:lift}(b), the formula for $D_d(W)$ in
+Proposition~\ref{prop:faces}, the extension to every $d\ge5$, Corollary~\ref{cor:more}, Remark~\ref{rem:mcmullen}, the open problems and the present text, and adapted the checker
+into \texttt{verify\_lift.py}, which was run for $d=5$ and $d=6$. No proof assistant was used. The polytope $R_{d-1}$ and
+the facts about it used here are due to Pineda-Villavicencio \cite{PV}, and the background on indecomposability to the
+authors cited in the introduction and in Remark~\ref{rem:mcmullen}. The human author directed and authorized the final
+release of this paper, stands behind every mathematical claim, citation and any remaining error, and assumes full and
+sole scholarly responsibility.
+
+\end{document}

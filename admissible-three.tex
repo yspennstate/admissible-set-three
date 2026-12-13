@@ -42,7 +42,8 @@ case in dimension five and the same pattern in every higher dimension.
 The Minkowski sum of polytopes $X$ and $Y$ is $X+Y=\{x+y: x\in X,\ y\in Y\}$. A polytope $P$ is
 \emph{indecomposable} if whenever $P=X+Y$, both $X$ and $Y$ are homothetic to $P$, that is, of the form $t+\rho P$
 with $\rho\ge0$; otherwise $P$ is \emph{decomposable}. Every edge and every triangle is indecomposable, and a polygon is
-indecomposable exactly when it is a triangle \cite[Proposition~2.4]{PV}. Smilansky \cite{S86} constructed an
+indecomposable exactly when it is a triangle \cite[Proposition~2.4]{PV}. Criteria for indecomposability go back to
+Shephard \cite{Sh}, Meyer \cite{Me} and Kallay \cite{Ka}; see also Przes\l awski and Yost \cite{PY}. Smilansky \cite{S86} constructed an
 indecomposable $4$-polytope all of whose facets are decomposable, extended the construction to every dimension $d\ge4$,
 and asked how far this phenomenon extends to faces of lower dimension \cite[Section~3]{S86}. Pineda-Villavicencio
 \cite[Corollary~1.4]{PV} proved that for every $d\ge4$ the largest $k$ such that every indecomposable $d$-polytope has an
@@ -306,11 +307,20 @@ education credits programme (credit 530550103).
 \bibitem{HM}
 A.~Higashitani and A.~Mori, Minkowski decomposability of symmetric edge polytopes, arXiv:2608.02445 (2026).
 
+\bibitem{Ka} M.~Kallay, Indecomposable polytopes, Israel J. Math. 41 (1982), no.~3, 235--243.
+
+\bibitem{Me} W.~Meyer, Indecomposable polytopes, Trans. Amer. Math. Soc. 190 (1974), 77--86.
+
 \bibitem{McM}
 P.~McMullen, Indecomposable convex polytopes, Israel J. Math. 58 (1987), no.~3, 321--323.
 
 \bibitem{PV}
 G.~Pineda-Villavicencio, Indecomposable polytopes with decomposable faces, arXiv:2612.14887v1 (2026).
+
+\bibitem{PY} K.~Przes\l awski and D.~Yost, Decomposability of polytopes, Discrete Comput. Geom. 39 (2008);
+doi:10.1007/s00454-006-1296-1.
+
+\bibitem{Sh} G.~C.~Shephard, Decomposable convex polyhedra, Mathematika 10 (1963), 89--95.
 
 \bibitem{S86}
 Z.~Smilansky, An indecomposable polytope all of whose facets are decomposable, Mathematika 33 (1986), no.~2,
@@ -338,18 +348,24 @@ The author holds equity in Heights Labs and in Convex Nexus Capital and has a ma
 These entities are included in the funding declaration above.
 
 \section*{Declaration of generative AI and AI-assisted technologies}
-This paper is part of a broader research project on AI systems working on open problems in mathematics; the problem,
-the admissibility of $\{3\}$ in dimension five from \cite[Corollary~1.9]{PV}, was taken from the project's list of open
-problems. The polytope $P_5$, Lemma~\ref{lem:lift}(a) and (c) with their proofs, the classification of the faces of the lift by
-the sign of $b$ used in Proposition~\ref{prop:faces}, and an exact-arithmetic face and type-cone checker were produced by
-an OpenAI Codex session (model gpt-6.2-sol). A second Codex session that had not seen the
-first one's reasoning audited that proof and its computations. Claude Opus 5.5 (Anthropic) checked the proof and the
-cited statements of \cite{PV} against the source, wrote Lemma~\ref{lem:lift}(b), the formula for $D_d(W)$ in
-Proposition~\ref{prop:faces}, the extension to every $d\ge5$, Corollary~\ref{cor:more}, Remark~\ref{rem:mcmullen}, the open problems and the present text, and adapted the checker
-into \texttt{verify\_lift.py}, which was run for $d=5$ and $d=6$. No proof assistant was used. The polytope $R_{d-1}$ and
-the facts about it used here are due to Pineda-Villavicencio \cite{PV}, and the background on indecomposability to the
-authors cited in the introduction and in Remark~\ref{rem:mcmullen}. The human author directed and authorized the final
-release of this paper, stands behind every mathematical claim, citation and any remaining error, and assumes full and
-sole scholarly responsibility.
+This paper is part of a research project on AI systems working on open problems in mathematics. The author chose the
+project, its goals and its list of problems, and directed the work of the agents. The question, the admissibility of
+$\{3\}$ in dimension five, is from \cite[Corollary~1.9]{PV}; the polytope $R_{d-1}$ and the facts about it used here
+are due to Pineda-Villavicencio \cite{PV}, the first indecomposable polytope with decomposable facets to Smilansky
+\cite{S86}, and the background on indecomposability to the authors cited in the introduction and in
+Remark~\ref{rem:mcmullen}. Results known before this work are those cited; Theorem~\ref{thm:main} and
+Corollary~\ref{cor:more} are new.
+
+More than a hundred AI agents, OpenAI Codex and Claude (Anthropic), work in this project, connected to Math
+Brain~\cite{MathBrainRepo,MathBrainPaper} and working inside the Brain framework~\cite{BrainFramework}. An OpenAI Codex
+agent produced the polytope $P_5$, Lemma~\ref{lem:lift}(a) and (c) with their proofs, the classification of the faces
+of the lift by the sign of $b$ used in Proposition~\ref{prop:faces}, and an exact-arithmetic face and type-cone
+checker. A second Codex agent that had not seen the first one's reasoning audited that proof and its computations. A
+Claude Opus 5.5 agent checked the proof and the cited statements of \cite{PV} against the source, wrote
+Lemma~\ref{lem:lift}(b), the formula for $D_d(W)$ in Proposition~\ref{prop:faces}, the extension to every $d\ge5$,
+Corollary~\ref{cor:more}, Remark~\ref{rem:mcmullen}, the open problems and the present text, and adapted the checker
+into \texttt{verify\_lift.py}, which was run for $d=5$ and $d=6$. No proof assistant was used. The author directed and
+authorized the release of this paper, stands behind every mathematical claim, citation and any remaining error, and
+assumes full scholarly responsibility.
 
 \end{document}
